@@ -8,8 +8,9 @@ like:
 * `wamole` - wack-a-mole, turns some lights on, every time you turn one off, another turns on
 * `toggler` - just lets you turn lights on and off
 * `blackout` - pressing a key inverts that key's row and column. hit a bunch and then challenge someone to undo what you did.
+* `soundgame` - each key plays its own note and lights up itself and the keys around it.
 
-To quit a game when running `games` you enter the ["sentinel sequence" 0,1,2,3,31](https://github.com/dmd/IBM-LPFK/blob/master/lpfk.py#L58)
+`games` starts `toggler`. To switch games, enter the ["sentinel sequence" 0,1,2,3,31](https://github.com/dmd/IBM-LPFK/blob/master/lpfk.py#L58) (the top row left to right, then the bottom-right key). One key lights up per game, starting with key 4 (the leftmost key of the second row), in the order toggler, blackout, wamole, soundgame. Press a lit key to start that game.
 
 ### See Also
 
