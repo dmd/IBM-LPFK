@@ -5,4 +5,5 @@ do
 	./toggler.py
 	./blackout.py
 	./wamole.py
+	./soundgame.py
 done
