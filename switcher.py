@@ -5,7 +5,7 @@ import subprocess
 
 from lpfk import lpfk
 
-GAMES = ['./toggler.py', './blackout.py', './wamole.py', './soundgame.py']
+GAMES = ['./toggler.py', './blackout.py', './wamole.py', './soundgame.py', './echo.py']
 FIRST_MENU_KEY = 4
 
 

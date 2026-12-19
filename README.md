@@ -9,8 +9,9 @@ like:
 * `toggler` - just lets you turn lights on and off
 * `blackout` - pressing a key inverts that key's row and column. hit a bunch and then challenge someone to undo what you did.
 * `soundgame` - each key plays its own note and lights up itself and the keys around it.
+* `echo` - a memory game on the four middle keys (G, C, E, A). Repeat the sequence it plays; it gets one step longer each round. Get it wrong and it buzzes, then lights one key per round you completed.
 
-`games` starts `toggler`. To switch games, enter the ["sentinel sequence" 0,1,2,3,31](https://github.com/dmd/IBM-LPFK/blob/master/lpfk.py#L58) (the top row left to right, then the bottom-right key). One key lights up per game, starting with key 4 (the leftmost key of the second row), in the order toggler, blackout, wamole, soundgame. Press a lit key to start that game.
+`games` starts `toggler`. To switch games, enter the ["sentinel sequence" 0,1,2,3,31](https://github.com/dmd/IBM-LPFK/blob/master/lpfk.py#L58) (the top row left to right, then the bottom-right key). One key lights up per game, starting with key 4 (the leftmost key of the second row), in the order toggler, blackout, wamole, soundgame, echo. Press a lit key to start that game.
 
 ### See Also
 
